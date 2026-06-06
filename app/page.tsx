@@ -79,9 +79,9 @@ export default function Home() {
 						href="https://github.com/aflyingbed"
 						target="_blank"
 						className="text-xl font-sangsang animate-pulse"
-						aria-label="Visit developer's GitHub"
+						aria-label="Visit developer's website"
 					>
-						aflyingbed
+						sam-k
 					</SFXLink>
 				</p>
 			</div>
